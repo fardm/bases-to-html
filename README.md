@@ -36,6 +36,7 @@
 - **Browser State (`localStorage`):** Interactions in the exported HTML page—such as active filters, grouping, sorting, selected view, theme, and page width—are saved locally in the browser's `localStorage`.
 - **Saved Export Preferences (`data.json`):** Your last used export modal settings are automatically saved in the plugin's `data.json` file and can be reset anytime in **Settings → Bases to HTML**.
 - **Custom Summary Formulas:** Custom formulas in **Add summary** are exported as static, display-only values and will not recalculate when filters are changed in the exported page (a dedicated formula engine is not currently supported).
+- **Custom CSS in the Online Demo:** The online demo uses custom CSS to style book covers as hardcovers and display tables as cards in the Overview view. You can find the CSS used for these customizations [here](https://github.com/fardm/bases-to-html/blob/vault/Bases-Style-for-Archive.css).
 
 <br>
 
