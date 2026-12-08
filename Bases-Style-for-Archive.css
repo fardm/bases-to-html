@@ -22,7 +22,8 @@ main[data-view-name="👁️ oveview"] {
         [data-group-value="short_film"],
         [data-group-value="theater"],
         [data-group-value="podcast"],
-        [data-group-value="media"]
+        [data-group-value="media"],
+        [data-group-value="Course"]
     ) [data-column="pages"] {
         display: none;
     }
@@ -69,15 +70,16 @@ main[data-view-name="👁️ oveview"] {
         margin: 0;
     }
 
-    [data-group-value="animation"] [data-column="file.name"] .summary-result-value::after { content: " animation"; }
-    [data-group-value="book"] [data-column="file.name"] .summary-result-value::after      { content: " book"; }
-    [data-group-value="documentary"] [data-column="file.name"] .summary-result-value::after { content: " documentary"; }
-    [data-group-value="short_film"] [data-column="file.name"] .summary-result-value::after { content: " short film"; }
-    [data-group-value="movie"] [data-column="file.name"] .summary-result-value::after     { content: " movie"; }
-    [data-group-value="series"] [data-column="file.name"] .summary-result-value::after    { content: " series"; }
-    [data-group-value="theater"] [data-column="file.name"] .summary-result-value::after   { content: " theater"; }
-    [data-group-value="podcast"] [data-column="file.name"] .summary-result-value::after    { content: " podcast"; }
-    [data-group-value="media"] [data-column="file.name"] .summary-result-value::after     { content: " media"; }
+    [data-group-value="animation"] [data-column="file.name"] .summary-result-value::after { content: " Animations"; }
+    [data-group-value="book"] [data-column="file.name"] .summary-result-value::after      { content: " Books"; }
+    [data-group-value="documentary"] [data-column="file.name"] .summary-result-value::after { content: " Documentaries"; }
+    [data-group-value="short_film"] [data-column="file.name"] .summary-result-value::after { content: " Short Films"; }
+    [data-group-value="movie"] [data-column="file.name"] .summary-result-value::after     { content: " Movies"; }
+    [data-group-value="series"] [data-column="file.name"] .summary-result-value::after    { content: " Series"; }
+    [data-group-value="theater"] [data-column="file.name"] .summary-result-value::after   { content: " Theaters"; }
+    [data-group-value="podcast"] [data-column="file.name"] .summary-result-value::after    { content: " Podcasts"; }
+    [data-group-value="media"] [data-column="file.name"] .summary-result-value::after     { content: " Media"; }
+    [data-group-value="Course"] [data-column="file.name"] .summary-result-value::after     { content: " Courses"; }
 
     td.bases-summary-cell[data-column="tags"] .summary-result-value {
       font-size: 2rem;
